@@ -1,0 +1,44 @@
+Welcome to the Rendor wiki!
+
+Some of you may be wondering how Rendor works. Currently this is the only page, so I'll add an example program to run: 
+```
+// Curent built in functions include:
+// echo(value) : prints to console
+// input(message) : takes in user input
+// sum(int) : calculates sum of all numbers up to input 
+
+// Main function where the program enters
+edef main() 
+{
+    // Variables
+    int = 1 // ints
+    flo = 1.0 // floats
+    string = "Hello World" // strings
+    bool = true // booleans 
+    arithmethic = 1(2+5)
+
+    echo(arithmethic)
+
+    // Example function call
+    bar = input("Enter Args(bar): ")
+    xyz(bool, bar)
+
+    if (bar == string)
+    {
+        echo("Hello World!!!!!!!")
+    }
+
+    if (flo >= 1)
+    {
+        echo("flo is 1.0")
+    }
+}
+
+// function xyz with arguments foo and bar
+edef xyz(foo, bar)
+{
+    echo(foo)
+    echo(bar)
+}
+```
+Over the next couple of weeks, I'll add some more pages to explain Rendor in further detail. Updates are planned to be released every 1 -2 months. Hope to cya in the next update!
